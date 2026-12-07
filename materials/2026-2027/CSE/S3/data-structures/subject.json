@@ -1,0 +1,31 @@
+{
+  "subjectName": "Data Structures",
+  "subjectCode": "DEMO-CST-DS",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "KTU-style curriculum — demonstration data; verify the applicable scheme",
+  "description": "An introductory course covering fundamental data structures and algorithms, including linear structures, trees, graphs, searching, and sorting.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Data Structures and Algorithm Analysis"
+    },
+    {
+      "id": "module-02",
+      "name": "Stacks and Queues"
+    },
+    {
+      "id": "module-03",
+      "name": "Linked Lists"
+    },
+    {
+      "id": "module-04",
+      "name": "Trees and Binary Search Trees"
+    },
+    {
+      "id": "module-05",
+      "name": "Graphs, Searching, Sorting and Hashing"
+    }
+  ]
+}

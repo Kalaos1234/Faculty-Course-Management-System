@@ -1,0 +1,31 @@
+{
+  "subjectName": "Programming in C",
+  "subjectCode": "DEMO-C-PROG",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "KTU-style curriculum — demonstration data; verify the applicable scheme",
+  "description": "A sample introductory programming course covering C language fundamentals, control structures, arrays, functions, pointers, and user-defined data types.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to C Programming"
+    },
+    {
+      "id": "module-02",
+      "name": "Operators and Control Statements"
+    },
+    {
+      "id": "module-03",
+      "name": "Arrays and Strings"
+    },
+    {
+      "id": "module-04",
+      "name": "Functions and Recursion"
+    },
+    {
+      "id": "module-05",
+      "name": "Pointers, Structures and File Handling"
+    }
+  ]
+}

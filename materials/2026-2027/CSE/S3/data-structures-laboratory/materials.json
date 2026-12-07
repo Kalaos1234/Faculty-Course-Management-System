@@ -1,0 +1,107 @@
+{
+  "materials": [
+    {
+      "title": "Module Outline (Demo)",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/module-outline.md",
+      "description": "Module titles only. Replace with the official syllabus."
+    },
+    {
+      "title": "Module 1 Lab Overview (Demo)",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lab Manual",
+      "file": "modules/module-01/module-summary.md",
+      "description": "Short demonstration summary of the key points in this module."
+    },
+    {
+      "title": "Module 2 Lab Overview (Demo)",
+      "category": "modules",
+      "module": "module-02",
+      "type": "Lab Manual",
+      "file": "modules/module-02/module-summary.md",
+      "description": "Short demonstration summary of the key points in this module."
+    },
+    {
+      "title": "Module 3 Lab Overview (Demo)",
+      "category": "modules",
+      "module": "module-03",
+      "type": "Lab Manual",
+      "file": "modules/module-03/module-summary.md",
+      "description": "Short demonstration summary of the key points in this module."
+    },
+    {
+      "title": "Module 4 Lab Overview (Demo)",
+      "category": "modules",
+      "module": "module-04",
+      "type": "Lab Manual",
+      "file": "modules/module-04/module-summary.md",
+      "description": "Short demonstration summary of the key points in this module."
+    },
+    {
+      "title": "Module 5 Lab Overview (Demo)",
+      "category": "modules",
+      "module": "module-05",
+      "type": "Lab Manual",
+      "file": "modules/module-05/module-summary.md",
+      "description": "Short demonstration summary of the key points in this module."
+    },
+    {
+      "title": "Lab Exercise Sheet 1 (Demo)",
+      "category": "lab-materials",
+      "type": "Lab Exercise",
+      "file": "lab-materials/exercise-sheet-01.md",
+      "description": "Sample questions for practice."
+    },
+    {
+      "title": "Practice Questions (Demo)",
+      "category": "assignments",
+      "type": "Practice Questions",
+      "file": "assignments/practice-questions.md",
+      "description": "Extra self-study questions with no answer key."
+    },
+    {
+      "title": "Lab Manual Template (Demo)",
+      "category": "lab-materials",
+      "type": "Lab Manual",
+      "file": "lab-materials/lab-manual-template.md",
+      "description": "Suggested layout for each experiment write-up."
+    },
+    {
+      "title": "Circular Queue Using an Array",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/circular-queue.c",
+      "description": "Enqueue and dequeue with wrap-around."
+    },
+    {
+      "title": "BST Insert and Traversals",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/bst-traversals.c",
+      "description": "Insert keys into a BST and print the three depth-first traversals."
+    },
+    {
+      "title": "Bubble Sort",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/bubble-sort.c",
+      "description": "Bubble sort with an early-exit flag."
+    },
+    {
+      "title": "Glossary of Key Terms (Demo)",
+      "category": "references",
+      "type": "Reference Material",
+      "file": "references/glossary.md",
+      "description": "Plain-language definitions of common terms."
+    },
+    {
+      "title": "Lab Record Guidelines (Demo)",
+      "category": "additional-resources",
+      "type": "Additional Resource",
+      "file": "additional-resources/study-notes.md",
+      "description": "A short study aid."
+    }
+  ]
+}

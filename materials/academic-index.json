@@ -1,0 +1,31 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s3-data-structures",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Data Structures",
+      "subjectCode": "DEMO-CST-DS",
+      "path": "materials/2026-2027/CSE/S3/data-structures/"
+    },
+    {
+      "id": "2026-2027-cse-s3-programming-in-c",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Programming in C",
+      "subjectCode": "DEMO-C-PROG",
+      "path": "materials/2026-2027/CSE/S3/programming-in-c/"
+    },
+    {
+      "id": "2026-2027-cse-s3-data-structures-laboratory",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Data Structures Laboratory",
+      "subjectCode": "DEMO-DS-LAB",
+      "path": "materials/2026-2027/CSE/S3/data-structures-laboratory/"
+    }
+  ]
+}

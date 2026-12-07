@@ -1,0 +1,31 @@
+{
+  "subjectName": "Data Structures Laboratory",
+  "subjectCode": "DEMO-DS-LAB",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "KTU-style curriculum — demonstration data; verify the applicable scheme",
+  "description": "A sample laboratory course providing practical exercises in implementing and testing fundamental data structures and algorithms using C.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "C Programming Fundamentals and Arrays"
+    },
+    {
+      "id": "module-02",
+      "name": "Stacks and Queues Implementation"
+    },
+    {
+      "id": "module-03",
+      "name": "Singly and Circular Linked Lists"
+    },
+    {
+      "id": "module-04",
+      "name": "Trees and Binary Search Trees"
+    },
+    {
+      "id": "module-05",
+      "name": "Searching, Sorting and Graph Algorithms"
+    }
+  ]
+}
